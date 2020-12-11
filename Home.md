@@ -2,45 +2,47 @@
 
 
 
-Parar vários containers:
+### Parar vários containers:
 docker stop $(docker ps -aq)
 
-Remover container
+### Remover container:
 docker container rm ID
 
-Vários containers
+### Vários containers:
 docker container prune
 
 
-Remover Imagem
+### Remover Imagem:
 docker rmi imagem:versao
 
-Várias imagens
+### Várias imagens:
 docker image prune (-a)
 
 
-Executar container parado
+### Executar container parado:
 docker container start 'container'
 
-Executar bash de container
+### Executar bash de container:
 docker exec -it 'container' /bin/bash
+
 docker attach 'container'
 
-Sair do container
+### Sair do container:
 Ctrl+p Ctrl+q
 
-Exportar container
+### Exportar container:
 docker export 'container' | gzip > 'nome'.tar.gz
 
-Importar container
+### Importar container:
 zcat 'nome'.tar.gz | docker import - 'novo-nome'
+
 OBS: Containers importados são tratados como imagens
 
 
-Exportar imagens 
+### Exportar imagens: 
 docker save 'imagem' | gzip -c > 'nome'.tar.gz
 
-Importar imagens
+### Importar imagens
 load 'nome'.tar.gz
 
 
