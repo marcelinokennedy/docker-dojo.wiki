@@ -81,7 +81,7 @@ TriggeredBy: ● docker.socket
              └─24321 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 ```
 
-Instalando o Docker agora não dá apenas o serviço do Docker (daemon), mas também o utilitário de linha de comando docker, ou o cliente do Docker. Vamos explorar como usar o comando docker mais tarde neste tutorial.
+Instalado o Docker não temos acesso apenas ao serviço do Docker (daemon), mas também o utilitário de linha de comando docker, ou o cliente do Docker. Vamos explorar como usar o comando docker a seguir.
 
 ### Passo 2 — Executando o Comando Docker Sem Sudo (Opcional)
 
