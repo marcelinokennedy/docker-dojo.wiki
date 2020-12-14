@@ -1,8 +1,8 @@
 ### Pré-requisitos
 Para seguir este tutorial, você precisará do seguinte:
 
-Um servidor Ubuntu 20.04 configurado conforme o Guia de configuração inicial de servidor do Ubuntu 20.04, incluindo um usuário sudo não root e um firewall.
-Uma conta no Docker Hub se você deseja criar suas próprias imagens e enviá-las para o Docker Hub, como mostrado nos passos 7 e 8.
+Uma máquina com Sistema operacional Ubuntu 20.04 ou posterior, incluindo um usuário sudo não root.
+Uma conta no Docker Hub se você deseja criar suas próprias imagens e enviá-las para o Docker Hub.
 
 
 ### Passo 1 — Instalando o Docker
