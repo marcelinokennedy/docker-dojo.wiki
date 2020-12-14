@@ -115,3 +115,8 @@ Se você precisar adicionar um usuário ao grupo docker com o qual você não es
 ```sh
 sudo usermod -aG docker username
 ```
+
+***
+Créditos: Digital Ocean
+
+[Como Instalar e Utilizar o Docker no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-pt)
