@@ -1,48 +1,7 @@
-# Docker Notations
+ 
+Docker é uma plataforma para desenvolver, enviar e executar aplicativos usando a tecnologia de virtualização de contêiner.
 
+A plataforma Docker consiste em várias ferramentas
 
-
-### Parar vários containers:
-docker stop $(docker ps -aq)
-
-### Remover container:
-docker container rm ID
-
-### Vários containers:
-docker container prune
-
-
-### Remover Imagem:
-docker rmi imagem:versao
-
-### Várias imagens:
-docker image prune (-a)
-
-
-### Executar container parado:
-docker container start 'container'
-
-### Executar bash de container:
-docker exec -it 'container' /bin/bash
-
-docker attach 'container'
-
-### Sair do container:
-Ctrl+p Ctrl+q
-
-### Exportar container:
-docker export 'container' | gzip > 'nome'.tar.gz
-
-### Importar container:
-zcat 'nome'.tar.gz | docker import - 'novo-nome'
-
-OBS: Containers importados são tratados como imagens
-
-
-### Exportar imagens: 
-docker save 'imagem' | gzip -c > 'nome'.tar.gz
-
-### Importar imagens
-load 'nome'.tar.gz
-
+Docker é um projeto de código aberto que automatiza a implantação de aplicativos dentro de contêineres de software, fornecendo uma camada adicional de abstração e automação de virtualização em nível de sistema operacional em Linux, Mac OS e Windows.
 
