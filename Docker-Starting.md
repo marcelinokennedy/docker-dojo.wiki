@@ -178,3 +178,4 @@ Importar imagens
 ```sh
 load 'nome'.tar.gz
 ```
+
