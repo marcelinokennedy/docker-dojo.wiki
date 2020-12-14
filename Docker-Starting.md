@@ -179,3 +179,7 @@ Importar imagens
 load 'nome'.tar.gz
 ```
 
+***
+Créditos: Digital Ocean
+
+[Como Instalar e Utilizar o Docker no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-pt)
