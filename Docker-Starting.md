@@ -178,6 +178,16 @@ Importar imagens
 ```sh
 load 'nome'.tar.gz
 ```
+Copiar arquivo do host para container
+```sh
+docker cp 'arquivo' 'container':'local-do-arquivo'
+```
+Copiar arquivo do container para o host
+```sh
+docker cp 'container':'local-do-arquivo' 'destimo'
+```
+
+
 
 ***
 Créditos: Digital Ocean
