@@ -184,9 +184,10 @@ docker cp 'arquivo' 'container':'local-do-arquivo'
 ```
 Copiar arquivo do container para o host
 ```sh
-docker cp 'container':'local-do-arquivo' 'destimo'
+docker cp 'container':'local-do-arquivo' 'destino'
 ```
 
+--
 
 
 ***
