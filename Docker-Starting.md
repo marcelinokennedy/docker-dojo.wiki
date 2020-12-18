@@ -180,11 +180,11 @@ load 'nome'.tar.gz
 ```
 Copiar arquivo do host para container
 ```sh
-docker cp 'arquivo' 'container':'local-do-arquivo'
+docker cp 'arquivo' 'container':'destino'
 ```
 Copiar arquivo do container para o host
 ```sh
-docker cp 'container':'local-do-arquivo' 'destino'
+docker cp 'container':'origem-do-arquivo' 'destino'
 ```
 
 --
