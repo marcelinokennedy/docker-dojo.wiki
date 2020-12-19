@@ -52,6 +52,11 @@ Você pode procurar imagens disponíveis no Docker Hub usando o comando docker c
 ```sh
 docker search ubuntu
 ```
+Filtros podem ser incluídos na pesquisa para refinar a busca:
+```sh 
+docker search --filter is-official=true ubuntu
+```
+OBS: No Docker Hub existem imagens oficiais e imagens 'criadas' por colaborações de usuários. Imagens não oficiais são imagens modificadas e com 'setups' definidos. 
 
 O script irá vasculhar o Docker Hub e devolverá uma lista de todas as imagens cujo nome correspondam ao string de pesquisa. Neste caso, o resultado será similar a este:
 ```
