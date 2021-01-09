@@ -116,7 +116,7 @@ Se você precisar adicionar um usuário ao grupo docker com o qual você não es
 sudo usermod -aG docker username
 ```
 
-[ Docker Starting] (https://github.com/marcelinokennedy/docker-dojo/wiki/Docker-Starting)
+[Docker Starting](https://github.com/marcelinokennedy/docker-dojo/wiki/Docker-Starting)
 
 
 ***
