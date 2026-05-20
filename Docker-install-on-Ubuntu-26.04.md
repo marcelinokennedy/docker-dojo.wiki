@@ -32,7 +32,7 @@ To manage Docker as a non-root user, create a docker group:
 Add your user to the docker group:
 ``usermod -aG docker $USER``
 
-# # ****If adding a different user, replace $USER with the actual username.****
+****If adding a different user, replace $USER with the actual username.****
 
 Check the installed Docker version:
 ``docker --version``
