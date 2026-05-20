@@ -14,20 +14,7 @@ Verify if Docker is active and running:
 
 Output:
 
-`● docker.service - Docker Application Container Engine`
-     `Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: enabled)`
-     `Active: active (running) since Wed 2026-05-20 09:30:23 -03; 1h 16min ago`
- `Invocation: d3aa43cc1bf145f5949c25f10122b61a`
-`TriggeredBy: ● docker.socket`
-       `Docs: https://docs.docker.com`
-   `Main PID: 362 (dockerd)`
-      `Tasks: 16`
-     `Memory: 79.2M (peak: 197M)`
-        `CPU: 46.888s`
-     `CGroup: /system.slice/docker.service`
-             `└─362 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock`
-
-<img width="912" height="239" alt="image" src="https://github.com/user-attachments/assets/6f69e159-92a9-47c6-ab63-a55309783aea" />
+<img width="912" height="234" alt="image" src="https://github.com/user-attachments/assets/0af32c70-16de-4db6-890b-b4cb5285eb45" />
 
 
 [Create Docker Group](https://wiki.crowncloud.net/index.php?How_to_Install_Docker_On_Ubuntu_26_04#Create+Docker+Group)[Create Docker Group](https://wiki.crowncloud.net/index.php?How_to_Install_Docker_On_Ubuntu_26_04#Create+Docker+Group)
@@ -58,3 +45,6 @@ Run the hello-world test container:
 
 Output:
 
+<img width="823" height="180" alt="image" src="https://github.com/user-attachments/assets/084f379f-4b20-4a5c-a36f-76728f80393a" />
+
+🎉 Done! Docker is successfully installed and running on Ubuntu 26.04.
